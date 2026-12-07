@@ -1,7 +1,7 @@
-/* 
-  Imperial Barber — Core Logic
-  Armazenamento local via localStorage.
-*/
+/* =========
+   Imperial Barber — Lógica do Painel Operacional da Equipe
+   Armazenamento local via localStorage e gerenciamento de agenda.
+   =========---------- */
 
 const $ = (selector) => document.querySelector(selector);
 const $$ = (selector) => [...document.querySelectorAll(selector)];
