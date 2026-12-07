@@ -31,6 +31,8 @@ O projeto não exige instalação de programas, dependências ou uso de terminal
 
     Abra o arquivo index.html diretamente em qualquer navegador web.
 
+Revisão técnica concluída
+
 Organização dos arquivos
 Plaintext
 
